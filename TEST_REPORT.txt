@@ -1,0 +1,46 @@
+Test report - Online Learning Platform
+Run: java -cp out com.asd.learning.test.TestRunner
+JDK: openjdk version "21.0.13.1" 2026-11-17
+
+=== Strategy ===
+  PASS  NoDiscount keeps the price
+  PASS  StudentDiscount takes 20%
+  PASS  CouponDiscount applies its own percent
+  PASS  CouponDiscount rejects percent above 100
+  PASS  CouponDiscount rejects negative percent
+  PASS  Strategy can be swapped at runtime
+=== Decorator ===
+  PASS  One decorator adds its price
+  PASS  Three decorators stack their prices
+  PASS  Description is built through the wrapper chain
+  PASS  Order of wrapping does not change the total
+  PASS  Title stays the same after wrapping
+  PASS  Wrapping does not change the original course
+=== Observer ===
+  PASS  All registered observers are notified
+  PASS  Event carries old and new status
+  PASS  No notification when the status does not change
+  PASS  Removed observer is not notified
+  PASS  Observer can unsubscribe while being notified
+  PASS  Dashboard observer counts active students
+=== Adapter ===
+  PASS  Adapter approves a normal payment
+  PASS  Adapter converts dollars to cents correctly (19.99)
+  PASS  Adapter reports a decline above the gateway limit
+  PASS  Adapter reports an invalid request (blank payer)
+  PASS  Adapter rejects a zero amount
+  PASS  Wallet fails when the balance is not enough
+  PASS  Wallet balance goes down after a payment
+=== Facade ===
+  PASS  Full workflow reaches COMPLETED
+  PASS  Failed payment keeps the status PENDING
+  PASS  Retry with another processor after a failure
+  PASS  Cannot start learning before paying
+  PASS  Cannot pay twice
+  PASS  Cannot finish before the course is active
+  PASS  Facade registers its default observers
+=== Integration ===
+  PASS  Student discount is charged on the decorated price
+  PASS  A payment too big for the gateway leaves the enrollment PENDING
+
+Result: 34 passed, 0 failed, 34 total
