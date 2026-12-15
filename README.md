@@ -16,6 +16,11 @@ Windows (PowerShell):
     mkdir out
     javac -d out (Get-ChildItem -Recurse src -Filter *.java).FullName
 
+## Windows scripts (project root)
+    compile.bat   compile the sources into out
+    run.bat       run the application (compiles first if out is missing)
+    test.bat      run the 34 tests (compiles first if out is missing)
+
 ## Run the application
     java -cp out com.asd.learning.app.Main
 
@@ -35,3 +40,6 @@ Sample coupon: WELCOME50. The wallet starts with 150.0; the bank limit is 5000.
     ├── facade/      Facade     - EnrollmentFacade (enroll, pay, startLearning, finish)
     ├── app/         Main       - interactive console menu
     └── test/        TestRunner - tests for every pattern
+
+## Repository
+https://github.com/Fatima-248/online-learning-platform-asd
